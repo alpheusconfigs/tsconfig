@@ -14,9 +14,7 @@
         "module": "esnext",
         "moduleResolution": "bundler",
         "resolveJsonModule": true,
-        "types": [
-            "*"
-        ],
+        "types": ["*"],
 
         /* Emit */
         "newLine": "lf",

@@ -1,6 +1,7 @@
 {
     "extends": "@apst/tsconfig/6",
-    "include": [
-        "src/**/*"
-    ]
+    "include": ["src/**/*"],
+    "compilerOptions": {
+        "noEmit": true
+    }
 }

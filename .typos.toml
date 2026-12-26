@@ -4,7 +4,6 @@ extend-exclude = [
     "__MACOSX/",
     ".DS_Store",
     "node_modules/",
-    "biome.jsonc",
     "tsconfig.json",
     "tsconfig.*.json",
     "*.log",

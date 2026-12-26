@@ -3,27 +3,31 @@
     "version": "1.0.0",
     "description": "A shareable TypeScript configuration",
     "keywords": [
-        "tsconfig",
-        "configuration",
         "config",
-        "ts",
-        "typescript",
+        "configuration",
+        "javascript",
         "js",
-        "javascript"
+        "ts",
+        "tsconfig",
+        "typescript"
     ],
     "homepage": "https://github.com/alpheusconfigs/tsconfig",
     "bugs": "https://github.com/alpheusconfigs/tsconfig/issues",
-    "repository": {
-        "type": "git",
-        "url": "https://github.com/alpheusconfigs/tsconfig.git",
-        "directory": "package"
-    },
     "license": "MIT",
     "author": {
         "name": "Alpheus",
         "email": "contact@alphe.us"
     },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/alpheusconfigs/tsconfig.git",
+        "directory": "package"
+    },
+    "files": [
+        "ts"
+    ],
     "type": "module",
+    "main": "./ts/5/tsconfig.json",
     "exports": {
         ".": "./ts/6/tsconfig.json",
         "./lib": "./ts/6/tsconfig.lib.json",
@@ -35,10 +39,6 @@
         "./7/lib": "./ts/6/tsconfig.lib.json",
         "./package.json": "./package.json"
     },
-    "main": "./ts/5/tsconfig.json",
-    "files": [
-        "ts"
-    ],
     "peerDependencies": {
         "typescript": "^5.0.0 || ^6.0.0 || ^7.0.0"
     },
