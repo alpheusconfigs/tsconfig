@@ -1,7 +1,8 @@
 set shell := ["bash", "-cu"]
 set windows-shell := ["pwsh", "-Command"]
 
-biome := "pnpm exec biome"
+oxfmt := "pnpm exec oxfmt"
+oxlint := "pnpm exec oxlint"
 
 tsc := "pnpm exec tsc"
 
@@ -17,7 +18,7 @@ i:
 
 # Format code
 fmt:
-    {{biome}} check --write .
+    {{oxfmt}}
 
 # Lint code with ls-lint
 ls-lint:
@@ -30,12 +31,9 @@ lslint: ls-lint
 typos:
     typos
 
-# Lint code
-lint: lslint typos
-
-# Lint code with Biome
-lint-biome:
-    {{biome}} lint .
+# Lint code with type check
+lint:
+    {{oxlint}} --fix --fix-suggestions --fix-dangerously
 
 # Run tests
 test:
@@ -43,7 +41,7 @@ test:
     pnpm -r --filter './tests/*' exec {{tsc}} -p tsconfig.lib.json --noEmit
 
 # Check code
-check: fmt lint test
+check: fmt ls-lint typos lint test
 
 # Bump package versions
 ver VERSION:

@@ -1,6 +1,4 @@
 {
     "extends": "@apst/tsconfig/5/lib",
-    "include": [
-        "src/**/*"
-    ]
+    "include": ["src/**/*"]
 }
